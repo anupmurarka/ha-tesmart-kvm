@@ -1,0 +1,51 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to TESmart HDMI KVM Switch",
+        "description": "Enter the static IP address and TCP port (default 5000) of your TESmart switch.",
+        "data": {
+          "host": "Host / IP address",
+          "port": "TCP Port",
+          "name": "Device name"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure TESmart HDMI KVM Switch",
+        "description": "Update the IP address, TCP port, or device name.",
+        "data": {
+          "host": "Host / IP address",
+          "port": "TCP Port",
+          "name": "Device name"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the switch over TCP.",
+      "invalid_response": "Connected, but received an unexpected response.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This switch is already configured.",
+      "reconfigure_successful": "Configuration updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Input Port Labels",
+        "description": "Customize the friendly name for each HDMI input port (1-8).",
+        "data": {
+          "input_1": "Input 1",
+          "input_2": "Input 2",
+          "input_3": "Input 3",
+          "input_4": "Input 4",
+          "input_5": "Input 5",
+          "input_6": "Input 6",
+          "input_7": "Input 7",
+          "input_8": "Input 8"
+        }
+      }
+    }
+  }
+}
